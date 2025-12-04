@@ -1,0 +1,67 @@
+<div class="card">
+  <h2>Instalación</h2>
+  <h3>¿Se precisa instalación?</h3>
+  <p>
+    Depende: si solo quieres probar Angular puedes usar su “playground” online
+    sin instalar nada. Pero para desarrollar un proyecto real en tu equipo sí se
+    necesita instalar herramientas locales.
+  </p>
+  <h3>¿Qué pasos hay que realizar para realizar la instalación?</h3>
+  <p>
+    1. Instalar Node.js (incluye npm) desde su web oficial.<br />
+    2. Abrir una terminal y ejecutar:
+    <code>npm install -g &#64;angular/cli</code> para instalar globalmente la
+    interfaz de línea de comandos de Angular (Angular CLI).<br />
+    3. Crear un nuevo proyecto con Angular CLI:
+    <code>ng new nombre‑del‑proyecto</code>. Angular te pedirá algunas
+    configuraciones básicas.<br />
+    4. Entrar al directorio del proyecto y arrancar el servidor de desarrollo:
+    <code>ng serve</code> (o <code>npm start</code> según la versión). Luego
+    puedes abrir tu navegador en <code>http://localhost:4200/</code> para ver la
+    app funcionando.
+  </p>
+  <h3>¿Versiones necesarias?</h3>
+  <p>
+    Es recomendable usar una versión LTS reciente de Node.js (por ejemplo,
+    ≥ v20.19.0 en la versión oficial más reciente) para asegurar compatibilidad.
+    Además, Angular CLI debe estar instalada globalmente para crear y gestionar
+    proyectos.
+  </p>
+  <h3>¿Rutas para tener en cuenta?</h3>
+  <p>
+    No hay rutas especiales: tras instalar globalmente Angular CLI, el comando
+    <code>ng</code> debe estar disponible en tu terminal desde cualquier carpeta
+    del sistema. Luego, cada proyecto Angular reside en su propia carpeta — la
+    ruta que tú elijas al crear el proyecto con <code>ng new</code>.
+  </p>
+  <h3>¿Variables de entorno?</h3>
+  <p>
+    Normalmente no necesitas configurar variables de entorno especiales para
+    usar Angular: basta con tener instalado Node.js/npm, y que el PATH del
+    sistema incluya los binarios de Node (para que <code>node</code> y
+    <code>npm</code> funcionen), lo que también permite que <code>ng</code> esté
+    disponible tras instalar Angular CLI.
+  </p>
+  <h3>¿Necesita base de datos?</h3>
+  <p>
+    No. Angular es un framework frontend para construir la interfaz cliente (lo
+    que corre en el navegador). No requiere base de datos por sí mismo: la
+    persistencia de datos (si la hay) se suele delegar a un backend externo o a
+    servicios web/API.
+  </p>
+
+  <h3>Comandos:</h3>
+  <ul>
+    <li>Node.js y npm instalados</li>
+    <li>Angular CLI</li>
+  </ul>
+  <pre><code>npm install -g &#64;angular/cli</code>
+<button class="copy-button">Copiar</button></pre>
+  <h3>Crear un proyecto</h3>
+  <pre>
+<code>ng new mi-proyecto-angular
+cd mi-proyecto-angular
+ng serve -o</code>
+<button class="copy-button">Copiar</button>
+</pre>
+</div>

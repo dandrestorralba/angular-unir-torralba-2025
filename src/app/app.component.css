@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background: #fafafa;
+}
+
+/* Colores basados en Angular */
+/* Rojo Angular: #dd0031 | Azul Angular: #1976d2 | Azul suave: #42a5f5 */
+
+header {
+  background: linear-gradient(
+    135deg,
+    #1976d2,
+    #42a5f5
+  ); /* Azul Angular más suave */
+  color: white;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+}
+header h2 {
+  margin: 5px 0;
+  font-size: 1.2em;
+  color: #f0f0f0;
+} /* Texto más claro para mejor contraste */
+header h3 {
+  margin: 5px 0;
+  font-size: 1em;
+  font-weight: normal;
+  color: #e0e0e0;
+}
+
+section {
+  padding: 20px;
+}
+
+h2 {
+  color: #dd0031;
+}
+
+pre {
+  background: #f7f7f7;
+  padding: 12px;
+  border-left: 5px solid #dd0031;
+  border-radius: 6px;
+  overflow-x: auto;
+}

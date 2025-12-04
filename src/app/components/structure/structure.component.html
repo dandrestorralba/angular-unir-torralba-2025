@@ -1,0 +1,111 @@
+<div class="card">
+  <h2>Primeros pasos</h2>
+  <h3>Cómo realizar una primera aproximación (“Hola Mundo”).</h3>
+  <p>
+    Para una primera aproximación con Angular, instala primero Angular CLI.
+    Luego, en una terminal, ejecuta <code>ng new nombre‑proyecto</code> para
+    crear un nuevo proyecto, navega al directorio del proyecto y lanza
+    <code>ng serve --open</code> (o <code>ng s -o</code>), lo cual abrirá
+    automáticamente tu navegador en
+    <code>http://localhost:4200/</code> mostrando la app básica. Puedes entrar
+    en el fichero <code>src/app/app.component.html</code> y reemplazar su
+    contenido por algo simple como `¡Hola Mundo!` para que aparezca en pantalla.
+  </p>
+  <h2>Utilización del framework:</h2>
+  <h3>¿Cómo empezar a crear una aplicación base?</h3>
+  <p>
+    Con Angular CLI: después de instalarla (`npm install -g &#64;angular/cli`),
+    creas un nuevo proyecto con `ng new "nombre‑proyecto", eliges opciones como
+    si usar routing o qué preprocesador de estilos preferir, y la CLI genera
+    toda la estructura base (carpetas src, assets, etc.) automáticamente.
+  </p>
+  <h3>¿Cómo visualizar los resultados de la ejecución?</h3>
+  <p>
+    Una vez creado el proyecto y dentro de su carpeta, ejecutas `ng serve
+    --open` (o `ng s -o`). Esto arranca un servidor de desarrollo, recompila la
+    app al detectar cambios, y abre tu navegador en `http://localhost:4200/`
+    para mostrar la aplicación en ejecución.
+  </p>
+  <h2>Explicación del funcionamiento del framework:</h2>
+  <h3>¿Actúa sobre páginas, ficheros, secciones…?</h3>
+  <p>
+    Angular estructura la aplicación mediante **componentes**: cada componente
+    controla una "vista" — una sección de la interfaz — mediante un archivo de
+    lógica (TypeScript), una plantilla HTML y estilos CSS. En vez de trabajar
+    con páginas HTML estáticas, Angular genera dinámicamente la vista en el
+    navegador, ensamblando componentes, gestionando datos y respondiendo a
+    interacciones.
+  </p>
+  <h3>¿Cómo se editan/modifican los ficheros que actúan en el framework?</h3>
+  <p>
+    Los ficheros se encuentran en la carpeta `src/`, normalmente bajo
+    `src/app/`. Por ejemplo, el componente raíz está en
+    `src/app/app.component.ts` (lógica), `app.component.html` (vista) y
+    `app.component.css` (estilos). Modificas estos archivos con un editor de
+    código, y gracias al sistema de recompilación automática de Angular CLI, los
+    cambios se renderizan en el navegador sin recargar manualmente.
+  </p>
+  <h3>
+    ¿Cómo se referencian los ficheros creados desde otras aplicaciones (si es el
+    caso)?
+  </h3>
+  <p>
+    Dentro de una misma aplicación Angular, los componentes se referencian
+    mediante su `selector`. Por ejemplo, si creas un componente con selector
+    `app‑home`, puedes incluirlo en las plantillas de otros componentes
+    simplemente usando esa etiqueta en el HTML: Angular se encarga de
+    renderizarlo. Si fueran distintos proyectos, tendrías que construir/compilar
+    uno como paquete, publicarlo y luego importar ese paquete en otro proyecto —
+    aunque lo habitual es usar Angular dentro de un mismo proyecto modular.
+  </p>
+
+  <h3>Estructura</h3>
+  <p>
+    Cuando creas un proyecto nuevo con Angular CLI, obtienes una estructura de
+    carpetas organizada que facilita el desarrollo y escalabilidad:
+  </p>
+  <ul>
+    <li><strong>e2e/</strong>: tests end-to-end del proyecto.</li>
+    <li><strong>node_modules/</strong>: dependencias del proyecto.</li>
+    <li><strong>src/</strong>: código fuente de la aplicación.</li>
+    <li><strong>angular.json</strong>: configuración del proyecto Angular.</li>
+    <li>
+      <strong>package.json</strong>: gestión de dependencias y scripts de npm.
+    </li>
+    <li><strong>tsconfig.json</strong>: configuración de TypeScript.</li>
+    <li><strong>README.md</strong>: documentación inicial del proyecto.</li>
+  </ul>
+  <p>Dentro de <strong>src/app/</strong>, los archivos principales son:</p>
+  <ul>
+    <li>
+      <strong>app.module.ts</strong>: módulo raíz que importa otros módulos y
+      declara componentes.
+    </li>
+    <li><strong>app.component.ts</strong>: lógica del componente principal.</li>
+    <li><strong>app.component.html</strong>: template principal.</li>
+    <li>
+      <strong>app.component.css</strong>: estilos del componente principal.
+    </li>
+    trong
+    <li>
+      <strong>app-routing.module.ts</strong>: configuración de rutas (si se ha
+      generado con routing).
+    </li>
+  </ul>
+  <p>
+    Además, puedes crear nuevos módulos y componentes usando el Angular CLI con
+    comandos como:
+  </p>
+  <pre>
+<code>ng generate component nombre-componente</code>
+<button class="copy-button">Copiar</button>
+</pre>
+  <pre>
+<code>ng generate module nombre-modulo</code>
+<button class="copy-button">Copiar</button>
+</pre>
+  <p>
+    Esto permite mantener una estructura modular y clara, facilitando la
+    escalabilidad y mantenimiento del proyecto.
+  </p>
+</div>

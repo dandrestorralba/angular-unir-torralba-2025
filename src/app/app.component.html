@@ -1,0 +1,33 @@
+<header>
+  <div
+    style="
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    "
+  >
+    <img
+      src="https://angular.io/assets/images/logos/angular/angular.png"
+      alt="Angular Logo"
+      style="height: 60px; margin: 5px"
+    />
+    <div style="text-align: center; flex: 1">
+      <h1>{{ nombreProyecto }}</h1>
+      <h2>{{ descripcion }}</h2>
+      <h3>{{ alumno }}</h3>
+    </div>
+    <img
+      src="https://www.ingebook.com/ib/pimg/Ingebook/00100_0000001719_UNIR_Transparente.png"
+      alt="UNIR Logo"
+      style="height: 60px; margin: 5px"
+    />
+  </div>
+</header>
+<section>
+  <app-overview></app-overview>
+  <app-setup></app-setup>
+  <app-structure></app-structure>
+  <app-conclusion></app-conclusion>
+</section>
+<router-outlet />
